@@ -2,7 +2,7 @@
   "schema": 2,
   "channel": "public",
   "repo": "Ryzz3nn/xhub-releases",
-  "updated": "2026-11-24T00:23:30.416Z",
+  "updated": "2026-11-28T16:21:13.272Z",
   "apps": {
     "xmirror": {
       "id": "xmirror",
@@ -75,17 +75,17 @@
       "name": "xTaskManage",
       "description": "Native Windows task manager with usage tracking",
       "kind": "portable",
-      "version": "0.6.4",
-      "tag": "v0.6.4",
+      "version": "0.6.6",
+      "tag": "v0.6.6",
       "asset": "xTaskManage.exe",
-      "assetId": 785081208,
-      "assetApiUrl": "https://api.github.com/repos/Ryzz3nn/xtaskmanage-releases/releases/assets/785081208",
-      "downloadUrl": "https://github.com/Ryzz3nn/xtaskmanage-releases/releases/download/v0.6.4/xTaskManage.exe",
-      "releaseUrl": "https://github.com/Ryzz3nn/xtaskmanage-releases/releases/tag/v0.6.4",
-      "size": 15276544,
-      "sha256": "505228680f68a8e93e3c860b759d7197bd7a6dcb834a7c6a054ef7e3d18ad6ff",
-      "published": "2026-11-24T00:21:56Z",
-      "notes": "Fixes the Processes list not scrolling and the search box not taking text after the window opened with Ctrl or Shift held (for example Ctrl+Shift+Esc).",
+      "assetId": 805168617,
+      "assetApiUrl": "https://api.github.com/repos/Ryzz3nn/xtaskmanage-releases/releases/assets/805168617",
+      "downloadUrl": "https://github.com/Ryzz3nn/xtaskmanage-releases/releases/download/v0.6.6/xTaskManage.exe",
+      "releaseUrl": "https://github.com/Ryzz3nn/xtaskmanage-releases/releases/tag/v0.6.6",
+      "size": 15302656,
+      "sha256": "36f70742eaf771db68cb5e94964c2e0e1cebada2fd69a7c4048245f3a807a897",
+      "published": "2026-11-28T16:12:59Z",
+      "notes": "Usage page: search field and an In use / Everything switch that hides apps never in front and Windows shell hosts.",
       "icon": "icons/xtaskmanage.png",
       "identifier": "com.ryzz3nn.xtaskmanage",
       "installDetect": {
@@ -115,7 +115,9 @@
         "f7b9262dd1d7979772ea77486f7e941a4501a7b424cbfa6043c1bc4a0e66a479": "0.6.0",
         "caa8a2eeb48ad461708482f706dcaa3202d05fadbff819360b16fcc15d737ccd": "0.6.1",
         "84e08357a1b5fa39054d7393f673956f789296d8ce1647de7303831e161dc5cc": "0.6.3",
-        "505228680f68a8e93e3c860b759d7197bd7a6dcb834a7c6a054ef7e3d18ad6ff": "0.6.4"
+        "505228680f68a8e93e3c860b759d7197bd7a6dcb834a7c6a054ef7e3d18ad6ff": "0.6.4",
+        "60d1cdaa4f09dd025d867c758518d79c2852e6736e3bfa8cdfc657317634fc40": "0.6.5",
+        "36f70742eaf771db68cb5e94964c2e0e1cebada2fd69a7c4048245f3a807a897": "0.6.6"
       }
     },
     "xspace": {
