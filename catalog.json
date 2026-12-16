@@ -2,7 +2,7 @@
   "schema": 2,
   "channel": "public",
   "repo": "Ryzz3nn/xhub-releases",
-  "updated": "2026-12-09T20:12:16.716Z",
+  "updated": "2026-12-16T03:06:51.885Z",
   "apps": {
     "xmirror": {
       "id": "xmirror",
@@ -75,17 +75,17 @@
       "name": "xTaskManage",
       "description": "Native Windows task manager with usage tracking",
       "kind": "portable",
-      "version": "0.6.6",
-      "tag": "v0.6.6",
+      "version": "0.6.7",
+      "tag": "v0.6.7",
       "asset": "xTaskManage.exe",
-      "assetId": 805168617,
-      "assetApiUrl": "https://api.github.com/repos/Ryzz3nn/xtaskmanage-releases/releases/assets/805168617",
-      "downloadUrl": "https://github.com/Ryzz3nn/xtaskmanage-releases/releases/download/v0.6.6/xTaskManage.exe",
-      "releaseUrl": "https://github.com/Ryzz3nn/xtaskmanage-releases/releases/tag/v0.6.6",
-      "size": 15302656,
-      "sha256": "36f70742eaf771db68cb5e94964c2e0e1cebada2fd69a7c4048245f3a807a897",
-      "published": "2026-11-28T16:12:59Z",
-      "notes": "Usage page: search field and an In use / Everything switch that hides apps never in front and Windows shell hosts.",
+      "assetId": 888138691,
+      "assetApiUrl": "https://api.github.com/repos/Ryzz3nn/xtaskmanage-releases/releases/assets/888138691",
+      "downloadUrl": "https://github.com/Ryzz3nn/xtaskmanage-releases/releases/download/v0.6.7/xTaskManage.exe",
+      "releaseUrl": "https://github.com/Ryzz3nn/xtaskmanage-releases/releases/tag/v0.6.7",
+      "size": 15301632,
+      "sha256": "32d02cbe8b165b2575a1e36cce664315275323fbff0454759e4a84ed75e8211a",
+      "published": "2026-12-16T01:51:59Z",
+      "notes": "Fixes\n- Search field takes text again after opening with Ctrl+Shift+Esc.\n- Mouse wheel scrolls the list again after a drag or resize.\n\nPerformance\n- Samples every 2 s while hidden in the tray, so it uses less CPU in the background.",
       "icon": "icons/xtaskmanage.png",
       "identifier": "com.ryzz3nn.xtaskmanage",
       "installDetect": {
@@ -117,7 +117,8 @@
         "84e08357a1b5fa39054d7393f673956f789296d8ce1647de7303831e161dc5cc": "0.6.3",
         "505228680f68a8e93e3c860b759d7197bd7a6dcb834a7c6a054ef7e3d18ad6ff": "0.6.4",
         "60d1cdaa4f09dd025d867c758518d79c2852e6736e3bfa8cdfc657317634fc40": "0.6.5",
-        "36f70742eaf771db68cb5e94964c2e0e1cebada2fd69a7c4048245f3a807a897": "0.6.6"
+        "36f70742eaf771db68cb5e94964c2e0e1cebada2fd69a7c4048245f3a807a897": "0.6.6",
+        "32d02cbe8b165b2575a1e36cce664315275323fbff0454759e4a84ed75e8211a": "0.6.7"
       }
     },
     "xspace": {
